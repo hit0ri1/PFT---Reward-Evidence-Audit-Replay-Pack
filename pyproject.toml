@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pft-reward-evidence-audit-replay-pack"
+version = "0.1.0"
+description = "Post-reward audit replay pack for evidence presence and contributor authorization checks."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+pft-reward-audit = "pft_reward_evidence_audit.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,62 @@
+{
+  "schema_family": "reward_evidence_audit_verdict",
+  "schema_version": "1.0",
+  "scenario_id": "evidence_gap_unverifiable",
+  "task_id": "task-1002",
+  "reward_id": "reward-1002",
+  "verdict": "integrity_risk",
+  "reason_codes": [
+    "PUBLIC_EVIDENCE_MISSING"
+  ],
+  "check_traces": [
+    {
+      "check": "contract_validation",
+      "status": "pass",
+      "reason_code": "PUBLIC_EVIDENCE_OK",
+      "detail": {
+        "validated_contracts": [
+          "rewarded_task_record",
+          "verification_requirement",
+          "public_artifact_metadata",
+          "contributor_authorization_snapshot"
+        ]
+      }
+    },
+    {
+      "check": "evidence_presence",
+      "status": "fail",
+      "reason_code": "PUBLIC_EVIDENCE_MISSING",
+      "detail": {
+        "required": true,
+        "declared_present": false,
+        "url": "https://example.org/proofs/task-1002"
+      }
+    },
+    {
+      "check": "authorization_identity",
+      "status": "pass",
+      "reason_code": "AUTHORIZATION_OK",
+      "detail": {
+        "contributor_id": "contrib-beta"
+      }
+    },
+    {
+      "check": "authorization_state",
+      "status": "pass",
+      "reason_code": "AUTHORIZATION_OK",
+      "detail": {
+        "required_state": "authorized",
+        "actual_state": "authorized"
+      }
+    },
+    {
+      "check": "authorization_scope",
+      "status": "pass",
+      "reason_code": "AUTHORIZATION_OK",
+      "detail": {
+        "task_type": "network_research"
+      }
+    }
+  ],
+  "input_summary_hash": "de0faf7fa366351d4227a1d06265880ad8eb4bf430f5fc66ec14dde00bc5d3db"
+}

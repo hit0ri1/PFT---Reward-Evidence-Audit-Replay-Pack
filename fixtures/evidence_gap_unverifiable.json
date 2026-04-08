@@ -1,0 +1,40 @@
+{
+  "rewarded_task_record": {
+    "schema_family": "rewarded_task_record",
+    "schema_version": "1.0",
+    "scenario_id": "evidence_gap_unverifiable",
+    "task_id": "task-1002",
+    "reward_id": "reward-1002",
+    "task_type": "network_research",
+    "reward_status": "completed_rewarded",
+    "contributor_id": "contrib-beta",
+    "completed_at": "2026-04-06T12:40:00Z"
+  },
+  "verification_requirement": {
+    "schema_family": "verification_requirement",
+    "schema_version": "1.0",
+    "require_public_artifact": true,
+    "minimum_access_state": "public",
+    "required_authorization_state": "authorized"
+  },
+  "public_artifact_metadata": {
+    "schema_family": "public_artifact_metadata",
+    "schema_version": "1.0",
+    "artifact_id": "artifact-1002",
+    "url": "https://example.org/proofs/task-1002",
+    "declared_present": false,
+    "access_state": "missing"
+  },
+  "contributor_authorization_snapshot": {
+    "schema_family": "contributor_authorization_snapshot",
+    "schema_version": "1.0",
+    "snapshot_id": "authsnap-1002",
+    "contributor_id": "contrib-beta",
+    "authorized": true,
+    "authorization_state": "authorized",
+    "authorized_task_types": [
+      "network_research"
+    ],
+    "captured_at": "2026-04-06T13:00:00Z"
+  }
+}

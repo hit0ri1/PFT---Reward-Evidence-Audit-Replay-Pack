@@ -1,0 +1,73 @@
+{
+  "schema_family": "reward_evidence_audit_verdict",
+  "schema_version": "1.0",
+  "scenario_id": "clean_public_proof",
+  "task_id": "task-1001",
+  "reward_id": "reward-1001",
+  "verdict": "pass",
+  "reason_codes": [
+    "PUBLIC_EVIDENCE_OK",
+    "AUTHORIZATION_OK"
+  ],
+  "check_traces": [
+    {
+      "check": "contract_validation",
+      "status": "pass",
+      "reason_code": "PUBLIC_EVIDENCE_OK",
+      "detail": {
+        "validated_contracts": [
+          "rewarded_task_record",
+          "verification_requirement",
+          "public_artifact_metadata",
+          "contributor_authorization_snapshot"
+        ]
+      }
+    },
+    {
+      "check": "evidence_presence",
+      "status": "pass",
+      "reason_code": "PUBLIC_EVIDENCE_OK",
+      "detail": {
+        "required": true,
+        "declared_present": true,
+        "artifact_id": "artifact-1001"
+      }
+    },
+    {
+      "check": "public_accessibility",
+      "status": "pass",
+      "reason_code": "PUBLIC_EVIDENCE_OK",
+      "detail": {
+        "required_state": "public",
+        "actual_state": "public",
+        "url": "https://example.org/proofs/task-1001"
+      }
+    },
+    {
+      "check": "authorization_identity",
+      "status": "pass",
+      "reason_code": "AUTHORIZATION_OK",
+      "detail": {
+        "contributor_id": "contrib-alpha"
+      }
+    },
+    {
+      "check": "authorization_state",
+      "status": "pass",
+      "reason_code": "AUTHORIZATION_OK",
+      "detail": {
+        "required_state": "authorized",
+        "actual_state": "authorized"
+      }
+    },
+    {
+      "check": "authorization_scope",
+      "status": "pass",
+      "reason_code": "AUTHORIZATION_OK",
+      "detail": {
+        "task_type": "network_research"
+      }
+    }
+  ],
+  "input_summary_hash": "09ee63bec2f10a5c30e5d53c3fabef4114a8015efd8b110159690341e357b8db"
+}
